@@ -238,6 +238,10 @@ exclude:
   - readme_preview/
   - gems/
   - migrations/
+  - MAINTAINING.md
+  - preview.cmd
+  - requirements.txt
+  - test/
   - vendor
 keep_files:
   - CNAME

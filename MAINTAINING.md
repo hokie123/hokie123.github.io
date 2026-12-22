@@ -1,7 +1,7 @@
 # Maintaining Haoqi Wang's academic homepage
 
 This site is built with [al-folio](https://github.com/alshedivat/al-folio) v1.x (Jekyll).
-It is currently **private / local-only**. Do not publish or push to a public repository until Haoqi approves.
+It is live at <https://hokie123.github.io/> (public GitHub repository `hokie123/hokie123.github.io`).
 
 ## Where things live
 
@@ -67,10 +67,23 @@ Unknown section names render only a heading with no body.
 - OpenAlex author ID for automated checks: `A5021880339` (may include false positives, so confirm
   every new record before adding it).
 
-The site is ready to be published as a GitHub Pages user site: create a public repository named
-`hokie123.github.io`, push this directory to its `main` branch, and enable Pages with
-"GitHub Actions" as the source. The included `.github/workflows/deploy.yml` builds the site.
-Change the repository visibility only after Haoqi explicitly asks for it.
+## GitHub publishing
+
+The live site is served by GitHub Pages from the **`gh-pages` branch** of
+`hokie123/hokie123.github.io`. The **`main` branch** holds the Jekyll source.
+The GitHub token available on this machine does not have `workflow` scope, so the repository
+does not use the al-folio GitHub Actions workflow; publishing is done locally:
+
+1. Build: `powershell -File bin\jekyll_local.ps1 build` (or `preview.cmd`).
+2. Commit the source change on the `publish` branch and push:
+   `git push github publish:main`.
+3. Rebuild the `_site` copy into `D:\DSBdata\DSBwork\projects\al-folio-gh-pages`, commit it,
+   and push that branch to `gh-pages`:
+   `git push github gh-pages`.
+
+The local `site` branch keeps the full al-folio history and workflow files. The `publish`
+branch is a single-commit snapshot used for GitHub. A future option is to add a token with
+`workflow` scope and enable the included deploy workflow.
 
 ## Open items
 
