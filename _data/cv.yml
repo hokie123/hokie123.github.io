@@ -1,0 +1,174 @@
+cv:
+  name: Haoqi Wang
+  label: Urban Analytics · Geospatial Data Science
+  email: wanghq@connect.hku.hk
+  location: Hong Kong SAR
+  image: ""
+  summary: I study how urban environments, mobility systems, and human-place relationships evolve over time. My work combines emerging urban data, geospatial analysis, machine learning, and spatial econometrics to understand urban dynamics and inform socially sustainable urban renewal.
+
+  social_networks:
+    - network: GitHub
+      username: hokie123
+
+  sections:
+    Education:
+      - institution: The University of Hong Kong
+        location: Hong Kong SAR
+        area: Urban Design and Transport
+        studyType: MSc
+        start_date: 2023-09
+        end_date: 2025-08
+        score: "GPA 3.65/4.3 (Distinction)"
+        highlights:
+          - "Master of Science in Urban Design and Transport."
+
+      - institution: Suzhou University of Science and Technology
+        location: Suzhou, China
+        area: Urban and Rural Planning
+        studyType: Five-year undergraduate degree
+        start_date: 2017-09
+        end_date: 2022-06
+        score: "GPA 84.08/100 (Top 15%)"
+
+    Experience:
+      - company: City University of Hong Kong
+        position: Research Assistant
+        location: Hong Kong SAR
+        start_date: 2026-03
+        end_date: 2026-09
+        summary: Department of Architecture and Civil Engineering (full-time).
+        highlights:
+          - Conducted research on historical district regeneration and autonomous mobility, using multimodal urban data and spatial analysis.
+          - Contributed to manuscript development.
+
+      - company: The University of Hong Kong
+        position: Research Assistant I
+        location: Hong Kong SAR
+        start_date: 2024-04
+        end_date: 2024-06
+        summary: Department of Urban Planning and Design (part-time).
+        highlights:
+          - Conducted GIS and sDNA-based pedestrian network analysis in Tai Po under Prof. Alain J. F. Chiaradia.
+          - Carried out fieldwork, network construction, and spatial mapping.
+
+    Projects:
+      - name: Autonomous Vehicle Spatial Deployment
+        start_date: 2026-06
+        end_date: present
+        summary: "Lead Researcher."
+        highlights:
+          - Built a spatial assessment framework for autonomous vehicle deployment suitability in Nanjing, linking potential mobility demand with transport, built-environment, socioeconomic, and urban spatial indicators.
+          - Applied Bayesian best-worst modelling and spatial analysis to derive indicator weights and map intra-urban differences in deployment readiness.
+          - Found a spatial mismatch between deployment readiness and potential demand, with population density and space-intervention potential as the strongest local predictors of demand.
+
+      - name: Global Transport Networks and Urban Decarbonization
+        start_date: 2025-08
+        end_date: 2026-02
+        summary: "Lead Researcher."
+        highlights:
+          - Built a 2011-2023 longitudinal database of 53 global cities tracking road-metro network evolution and transport carbon emissions.
+          - Developed a competition-cooperation framework and identified two thresholds for per-capita emissions, based on local-road provision relative to metro lines and simultaneous access to main roads and the metro.
+          - Counterfactual simulations showed that optimizing road-metro structures could reduce per-capita emissions by approximately 26% by 2035 relative to baseline.
+
+      - name: Cross-regional Investment and Poverty Alleviation
+        start_date: 2024-12
+        end_date: 2026-01
+        summary: "Lead Analyst."
+        highlights:
+          - Constructed a 2006-2023 cross-regional investment network for China's 832 designated impoverished counties from about 7 million enterprise investment records.
+          - Built a dual-track framework separating pairing and non-pairing investment flows, and used difference-in-differences and event-study analysis to estimate the effects of the Anti-Poverty War Campaign (2015-2020).
+          - Found that the campaign increased investment inflows mainly through the pairing track, which also produced stronger local growth effects.
+
+    Publications:
+      - title: "Cultural reinforcement or commercial reconfiguration? Unraveling how historical district regeneration reshapes place attachment via cross-city multi-modal analysis"
+        authors:
+          - Hu, Yu
+          - Wang, Haoqi
+          - Li, Pengcheng
+          - Chen, Jinliu
+        publisher: Acta Psychologica
+        releaseDate: 2026-11
+        url: https://doi.org/10.1016/j.actpsy.2026.108028
+        summary: Equal contribution by Hu, Y. and Wang, H.
+
+      - title: "Assessment of influential factors on commute and life satisfaction in a historic campus-adjacent environment: Evidence from a comparison study of twin cities"
+        authors:
+          - Chen, Jinliu
+          - Li, Pengcheng
+          - Wang, Haoqi
+        publisher: Journal of Urban Planning and Development
+        releaseDate: 2025-03
+        url: https://doi.org/10.1061/JUPDDM.UPENG-5171
+        summary: Corresponding author.
+
+      - title: "Revealing urban-rural sustainability dynamics based on multi-source data and machine learning: spatio-temporal hotspots, driving mechanisms, and non-linear thresholds in Suzhou, China"
+        authors:
+          - Gan, Wenquan
+          - Wang, Haoqi
+          - Li, Pengcheng
+          - Liu, Jiana
+          - Chen, Jinliu
+        publisher: Frontiers in Environmental Science
+        releaseDate: 2025
+        url: https://doi.org/10.3389/fenvs.2025.1712246
+        summary: Equal contribution by Gan, W. and Wang, H.
+
+      - title: "Deciphering public health policy affairs on urban greenspaces development: A decade of demand-side suggestions from China's two sessions system"
+        authors:
+          - Chen, Jinliu
+          - Gong, Puyue
+          - Hu, Mengzhi
+          - Han, Weipeng
+          - Wang, Haoqi
+          - Li, Pengcheng
+          - Zhu, Jiming
+        publisher: Cities
+        releaseDate: 2026-07
+        url: https://doi.org/10.1016/j.cities.2026.107040
+
+      - title: "Portraying heritage corridor dynamics and cultivating conservation strategies based on environment spatial model: An integration of multi-source data and image semantic segmentation"
+        authors:
+          - Chen, Jinliu
+          - Zhao, Xiaoxin
+          - Wang, Haoqi
+          - Yan, Jianxiong
+          - Yang, Di
+          - Xie, Kong
+        publisher: Heritage Science
+        releaseDate: 2024-12
+        url: https://doi.org/10.1186/s40494-024-01497-7
+
+    Awards:
+      - title: Gold Prize (Team Leader), WUPENiCity International Competition on Urban Sustainability Reports
+        date: 2021
+        awarder: WUPENiCity
+
+      - title: Top 30 of 427 Teams, International Design Competition, Jiaxing Nanhu Pedestrian Bridge
+        date: 2022
+
+      - title: Second Prize, Urban Micro-Regeneration Planning and Design Competition, Tianjin Binhai New Area
+        date: 2021
+
+      - title: First Prize, Kunshan Chaoyang District Urban Design Competition
+        date: 2020
+
+      - title: Third Prize, National College Student Rural Planning Competition
+        date: 2020
+
+      - title: Group Leader, Five-University Joint Graduation Design (UC4+)
+        date: 2022
+        summary: Coordinated a 50-member cross-university team.
+
+    Skills:
+      - name: Programming
+        keywords: "Python, R, SQL, MATLAB; large-scale longitudinal and multi-source data processing"
+      - name: Geospatial and Network Analysis
+        keywords: "ArcGIS Pro, sDNA; spatial analysis, network analysis, remote sensing, geospatial data integration"
+      - name: Quantitative and Computational Methods
+        keywords: "Causal inference (DID, event study), panel-data modelling, spatial econometrics, supervised machine learning, explainable AI, Bayesian multi-criteria modelling, PLS-SEM"
+      - name: Visualization and Design
+        keywords: "Scientific visualization in Python and R; Adobe Creative Suite, Rhino, Grasshopper, AutoCAD, SketchUp"
+
+    Interests:
+      - name: Research Interests
+        keywords: "Urban analytics, urban regeneration, mobility and transport decarbonization, human-place relationships, geospatial AI"
