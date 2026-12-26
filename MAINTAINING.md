@@ -15,7 +15,7 @@ It is live at <https://hokie123.github.io/> (public GitHub repository `hokie123/
 | Social links (email, Scholar, ORCID, GitHub) | `_data/socials.yml` |
 | Site title, description, URL, Scholar name matching | `_config.yml` |
 | Profile image | `assets/img/prof_pic.jpg` |
-| Homepage profile copy, facts, and research cards | `_pages/about.md` (`hero`, `research_areas`) |
+| Homepage hero copy and research cards | `_pages/about.md` (`hero`, `research_areas`) |
 | Figma-inspired UI theme | `assets/css/figma.css` |
 | Font/CSS loader | `_includes/head.liquid` |
 | Custom homepage layout | `_layouts/about.liquid` |
@@ -76,19 +76,15 @@ Unknown section names render only a heading with no body.
 
 ## UI theme
 
-The site uses a custom Figma-inspired flat theme loaded from `assets/css/figma.css`. It keeps
-the structure of an academic homepage and applies the graphic language of Figma: Inter Tight
-display type, flat colour blocks, geometric accents, and the brand palette, without a
-commercial landing-page structure. The layout overrides (`_layouts/about.liquid`,
-`_layouts/default.liquid`, `_includes/head.liquid`, `_includes/header.liquid`,
-`_includes/footer.liquid`) are local overrides of gem-owned files. Keep them in place; if
-al-folio gems are updated, compare them with the gem versions.
+The site uses a custom Figma-inspired theme loaded from `assets/css/figma.css`. The layout
+overrides (`_layouts/about.liquid`, `_layouts/default.liquid`, `_includes/head.liquid`,
+`_includes/header.liquid`, `_includes/footer.liquid`) are local overrides of gem-owned files.
+Keep them in place; if al-folio gems are updated, compare them with the gem versions.
 
 - Brand palette: `#A259FF` purple, `#1ABCFE` blue, `#0ACF83` green, `#F24E1E` orange.
 - Typography: Inter Tight for display headings, Inter for body text.
 - Dark mode is supported through `html[data-theme="dark"]`.
-- The profile header uses `assets/img/prof_pic.jpg` framed by flat colour shapes.
-- Homepage copy is in `_pages/about.md` (`hero`, `research_areas`).
+- The homepage canvas visual uses `assets/img/prof_pic.jpg` inside a selection frame.
 
 ## GitHub publishing
 
