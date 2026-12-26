@@ -1,0 +1,32 @@
+<footer class="figma-footer" role="contentinfo">
+  <div class="figma-footer-inner">
+    <div class="figma-footer-brand">
+      <a class="figma-brand figma-brand--footer" href="{{ '/' | relative_url }}">
+        <span class="figma-brand-mark" aria-hidden="true">HW</span>
+        <span class="figma-brand-text">Haoqi Wang</span>
+      </a>
+      <p class="figma-footer-note">Urban analytics · geospatial data science · human–place relationships.</p>
+    </div>
+
+    <div class="figma-footer-col">
+      <h3>Explore</h3>
+      <a href="{{ '/' | relative_url }}">About</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+      <a href="{{ '/news/' | relative_url }}">News</a>
+    </div>
+
+    <div class="figma-footer-col">
+      <h3>Connect</h3>
+      <a href="mailto:{{ site.data.socials.email }}">Email</a>
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://orcid.org/{{ site.data.socials.orcid_id }}" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://github.com/{{ site.data.socials.github_username }}" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+
+  <div class="figma-footer-bottom">
+    <span>© {{ site.time | date: '%Y' }} Haoqi Wang</span>
+    <span>Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a> theme</span>
+  </div>
+</footer>
