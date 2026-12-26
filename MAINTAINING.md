@@ -15,13 +15,6 @@ It is live at <https://hokie123.github.io/> (public GitHub repository `hokie123/
 | Social links (email, Scholar, ORCID, GitHub) | `_data/socials.yml` |
 | Site title, description, URL, Scholar name matching | `_config.yml` |
 | Profile image | `assets/img/prof_pic.jpg` |
-| Homepage hero copy and research cards | `_pages/about.md` (`hero`, `research_areas`) |
-| Figma-inspired UI theme | `assets/css/figma.css` |
-| Font/CSS loader | `_includes/head.liquid` |
-| Custom homepage layout | `_layouts/about.liquid` |
-| Navigation bar | `_includes/header.liquid` |
-| Footer | `_includes/footer.liquid` |
-| Full-bleed homepage wrapper | `_layouts/default.liquid` |
 
 Other relevant settings in `_config.yml`:
 
@@ -73,18 +66,6 @@ Unknown section names render only a heading with no body.
 - ORCID record: <https://orcid.org/0009-0006-1302-0694>
 - OpenAlex author ID for automated checks: `A5021880339` (may include false positives, so confirm
   every new record before adding it).
-
-## UI theme
-
-The site uses a custom Figma-inspired theme loaded from `assets/css/figma.css`. The layout
-overrides (`_layouts/about.liquid`, `_layouts/default.liquid`, `_includes/head.liquid`,
-`_includes/header.liquid`, `_includes/footer.liquid`) are local overrides of gem-owned files.
-Keep them in place; if al-folio gems are updated, compare them with the gem versions.
-
-- Brand palette: `#A259FF` purple, `#1ABCFE` blue, `#0ACF83` green, `#F24E1E` orange.
-- Typography: Inter Tight for display headings, Inter for body text.
-- Dark mode is supported through `html[data-theme="dark"]`.
-- The homepage canvas visual uses `assets/img/prof_pic.jpg` inside a selection frame.
 
 ## GitHub publishing
 
