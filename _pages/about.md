@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Urban analytics · Geospatial data science · Emerging urban data and AI
+subtitle: Urban analytics · Geospatial data science · Urban regeneration
 
 profile:
   align: right
@@ -11,17 +11,15 @@ profile:
 
 hero:
   eyebrow: Urban analytics · Hong Kong SAR
-  headline: Urban analytics for cities that work for everyone.
+  role: Urban analytics · geospatial data science · urban regeneration
   lead: I study how urban environments, mobility systems, and human–place relationships evolve over time, using emerging data and AI to inform socially sustainable urban renewal.
-  primary_label: Explore publications
-  primary_url: /publications/
-  secondary_label: Email me
-  secondary_url: mailto:wanghq@connect.hku.hk
-  tags:
-    - Urban regeneration
-    - Mobility
-    - Life satisfaction
-    - Geospatial AI
+  facts:
+    - label: Based in
+      value: Hong Kong SAR
+    - label: Education
+      value: MSc Urban Design and Transport, The University of Hong Kong
+    - label: Focus
+      value: Urban analytics, regeneration, and mobility
 
 research_areas:
   - title: Urban regeneration and vitality
